@@ -41,7 +41,7 @@ def warn_once(logger_name: str, message: str):
 
 @lru_cache(maxsize=1)
 def load_maestro_metadata_json() -> dict[str, Any]:
-    """Loads MAESTRO metadata json ."""
+    """Loads MAESTRO metadata json."""
     with (
         resources.files("ariautils.config")
         .joinpath("maestro_metadata.json")
@@ -54,7 +54,7 @@ def load_maestro_metadata_json() -> dict[str, Any]:
 def load_aria_midi_metadata_json(
     metadata_load_path: Path | str | None = None,
 ) -> dict[int, dict[str, Any]]:
-    """Loads MAESTRO metadata json."""
+    """Loads Aria-MIDI metadata json."""
     if metadata_load_path is None:
         metadata_load_path = Path(
             str(

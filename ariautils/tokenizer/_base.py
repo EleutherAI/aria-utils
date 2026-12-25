@@ -64,7 +64,7 @@ class Tokenizer:
 
         This function should be overridden if additional transformations are
         required, e.g., adding additional tokens. The default behavior is to
-        call tokenize_midi_dict.
+        call _tokenize_midi_dict.
 
         Args:
             midi_dict (MidiDict): The MidiDict to tokenize.
@@ -92,12 +92,12 @@ class Tokenizer:
     def detokenize(self, tokenized_seq: list[Token], **kwargs: Any) -> MidiDict:
         """Detokenizes a MidiDict object.
 
-        This function should be overridden if additional are required during
-        detokenization. The default behavior is to call detokenize_midi_dict.
+        This function should be overridden if additional work is required during
+        detokenization. The default behavior is to call _detokenize_midi_dict.
 
         Args:
             tokenized_seq (list): The sequence of tokens to detokenize.
-            **kwargs (Any): Additional keyword arguments passed to detokenize_midi_dict.
+            **kwargs (Any): Additional keyword arguments passed to _detokenize_midi_dict.
 
         Returns:
             MidiDict: A MidiDict reconstructed from the tokens.
